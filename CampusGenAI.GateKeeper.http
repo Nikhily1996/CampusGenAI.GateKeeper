@@ -1,0 +1,6 @@
+@CampusGenAI.GateKeeper_HostAddress = http://localhost:5293
+
+GET {{CampusGenAI.GateKeeper_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
